@@ -1,0 +1,6 @@
+# Firebase
+firebase-config.js
+
+# General
+node_modules/
+.DS_Store

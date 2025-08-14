@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="login-screen" class="screen active">
+            <h1>Welcome to Chat!</h1>
+            <input type="text" id="username-input" placeholder="Enter your username">
+            <button id="join-chat-btn">Join Chat</button>
+            <p id="auth-error" class="error-message"></p>
+        </div>
+
+        <div id="chat-screen" class="screen">
+            <div class="sidebar">
+                <h2>Rooms</h2>
+                <ul id="room-list"></ul>
+                <div class="create-room">
+                    <input type="text" id="new-room-input" placeholder="New room name">
+                    <button id="create-room-btn">Create</button>
+                </div>
+
+                <h2 style="margin-top: 20px;">Online Users</h2>
+                <ul id="online-users-list"></ul>
+            </div>
+            <div class="main-chat">
+                <div class="chat-header">
+                    <h2 id="current-room-name">Select a Room</h2>
+                </div>
+                <div class="messages" id="messages">
+                    <!-- Chat messages will be appended here -->
+                </div>
+                <div class="message-input">
+                    <input type="text" id="message-text" placeholder="Type your message...">
+                    <button id="send-message-btn">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Private Chat Modal -->
+    <div id="private-chat-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="private-chat-header">Private Chat</h2>
+                <span class="close-button" id="close-private-chat-btn">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="messages" id="private-messages">
+                    <!-- Private messages will be appended here -->
+                </div>
+                <div class="message-input">
+                    <input type="text" id="private-message-input" placeholder="Type your private message...">
+                    <button id="send-private-message-btn">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="client.js"></script>
+</body>
+</html>

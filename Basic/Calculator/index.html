@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Calculator</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="calculator-app">
+    <div class="app-container">
+        <!-- History Panel -->
+        <div class="history-panel">
+            <div class="history-header">
+                <h3>History</h3>
+                <button class="clear-history-btn" onclick="clearHistory()">Clear</button>
+            </div>
+            <div class="history-content" id="historyContent">
+                <div class="history-item">
+                    <div class="history-calculation">263,301 + 336,398 + 100,000</div>
+                    <div class="history-result">= 699,699</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Calculator Panel -->
+        <div class="calculator-panel">
+            <!-- Display -->
+            <div class="display">
+                <div class="calculation" id="calculation">
+                    263,301 + 336,398 + 100,000
+                </div>
+                <div class="result" id="result">
+                    699,699
+                </div>
+            </div>
+
+            <!-- Button Grid -->
+            <div class="buttons">
+                <!-- Row 1 -->
+                <button class="btn-function" onclick="clearAll()">C</button>
+                <button class="btn-function" onclick="backspace()">⌫</button>
+                <button class="btn-operator" onclick="operation('%')">%</button>
+                <button class="btn-operator" onclick="operation('÷')">÷</button>
+
+                <!-- Row 2 -->
+                <button class="btn-number" onclick="appendNumber('7')">7</button>
+                <button class="btn-number" onclick="appendNumber('8')">8</button>
+                <button class="btn-number" onclick="appendNumber('9')">9</button>
+                <button class="btn-operator" onclick="operation('×')">×</button>
+
+                <!-- Row 3 -->
+                <button class="btn-number" onclick="appendNumber('4')">4</button>
+                <button class="btn-number" onclick="appendNumber('5')">5</button>
+                <button class="btn-number" onclick="appendNumber('6')">6</button>
+                <button class="btn-operator" onclick="operation('-')">−</button>
+
+                <!-- Row 4 -->
+                <button class="btn-number" onclick="appendNumber('1')">1</button>
+                <button class="btn-number" onclick="appendNumber('2')">2</button>
+                <button class="btn-number" onclick="appendNumber('3')">3</button>
+                <button class="btn-operator" onclick="operation('+')">+</button>
+
+                <!-- Row 5 -->
+                <button class="btn-number btn-zero" onclick="appendNumber('0')">0</button>
+                <button class="btn-number" onclick="appendDecimal()">.</button>
+                <button class="btn-equals" onclick="calculate()">=</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
